@@ -1,0 +1,917 @@
+[
+    {
+        "id": "gilli-danda",
+        "slug": "gilli-danda",
+        "title": "Gilli Danda",
+        "description": "An ancient Indian sport played with a stick and a peg, requiring precision, power, and strategy.",
+        "category": "Traditional",
+        "history": "Ideally originating over 2500 years ago during the Mauryan Empire, Gilli Danda is often considered the ancestor of Western games like Cricket and Baseball. It was played across the Indian subcontinent as a test of hand-eye coordination and spatial awareness.",
+        "playerCount": "2 Teams (Unlimited players)",
+        "equipment": {
+            "danda": {
+                "name": "Danda",
+                "spec": "2-foot wooden stick used to strike.",
+                "material": "Wood (typically Teak or Mango)"
+            },
+            "gilli": {
+                "name": "Gilli",
+                "spec": "3-5 inch tapered wooden peg.",
+                "shape": "Oval with tapered ends"
+            }
+        },
+        "rules": {
+            "setup": "A small oval pit called the 'Guchhi' is dug. The Gilli is placed across it.",
+            "strike": "The player uses the Danda to lift the Gilli into the air (the 'Uchaal') and then strikes it while it's airborne.",
+            "scoring": "Distance is measured in 'Danda-lengths'. If the fielding team catches the Gilli, the striker is out.",
+            "out_conditions": [
+                "Caught caught mid-air by a fielder.",
+                "Striking the ground instead of the Gilli three times.",
+                "Failing to hit the Gilli after the lift."
+            ]
+        },
+        "stepByStepRules": [
+            "Dig a small oval pit (Guchhi).",
+            "Place the Gilli across the Guchhi with ends floating.",
+            "Strike the tapered end to lift it vertically (Uchaal).",
+            "Smash the airborne Gilli horizontally.",
+            "Measure distance if not caught."
+        ],
+        "standardPlay": [
+            "Phase 1: The Setup",
+            "The playing field has no fixed boundary but typically requires a clearance of 100 meters.",
+            "A small oval-shaped hole 'Guchhi' (approx 4-6 inches long, 2 inches deep) is dug in the center.",
+            "The Gilli is placed horizontally across the Guchhi.",
+            "The Striking Team player stands perpendicular to the Guchhi.",
+            "Fielding Team players scatter in the field without fixed positions.",
+            "",
+            "Phase 2: The Lift (Uchaal)",
+            "The Striker uses the Danda to strike one tapered end of the Gilli with downward force.",
+            "This causes the Gilli to flip vertically into the air.",
+            "A failed lift (Gilli doesn't leave the Guchhi) counts as a strike. 3 failed lifts = Out.",
+            "",
+            "Phase 3: The Strike (Tull)",
+            "While the Gilli is airborne from the lift, the Striker must hit it horizontally.",
+            "The objective is to hit it as far as possible.",
+            "The ideal contact point is the thick center of the Gilli for maximum momentum transfer.",
+            "",
+            "Phase 4: Fielding & Measurement",
+            "If a Fielder catches the Gilli mid-air, the Striker is OUT immediately.",
+            "If the Gilli lands safely, the distance is measured from the Guchhi to the landing spot.",
+            "Measurement is done using the Danda as the unit.",
+            "1 Danda Length = 1 Point.",
+            "",
+            "Phase 5: The Challenge (Optional 'Gilli-Return')",
+            "Instead of measuring, the fielder can try to throw the Gilli back at the Danda placed over the Guchhi.",
+            "If the Gilli hits the Danda, the striker is OUT.",
+            "If it misses, the striker gets a free hit from the landing spot (Double Points)."
+        ],
+        "deepDive": {
+            "heritage": "Originating in the dusty fields of rural India, Gilli Danda is often cited as the rustic ancestor of Cricket and Baseball. Ancient texts suggest it was played during the Mauryan era as a training method for eye-hand coordination in archery. The game requires zero cost, utilizing simple wooden sticks found in nature, making it the quintessential 'Game of the Soil'.",
+            "foulGlossary": [
+                {
+                    "term": "Guchhi Breach",
+                    "description": "Stepping into the Guchhi pit while striking."
+                },
+                {
+                    "term": "Body Touch",
+                    "description": "If the Gilli touches the striker's body during the lift."
+                },
+                {
+                    "term": "Danda Drop",
+                    "description": "Dropping the Danda during the run-up or strike."
+                }
+            ],
+            "winningStrategies": [
+                "The 'Helicopter' Lift: Strike the Gilli tip with a slicing motion to make it hover longer, giving you more time for the power shot.",
+                "Gap Placement: Unlike cricket, there are no gaps. Aim for the area with the sun in the fielders' eyes.",
+                "The Soft catch Trick: As a fielder, run with the flight of the Gilli to soften the impact, as the sharp wood can cause injury."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Crossing the 'crease' line while striking counts as a foul. Two fouls result in a turn loss.",
+            "tournament_mode": "Played in 4 quarters of 10 minutes each. Points are awarded for distance and style (vertical lift)."
+        },
+        "physics": {
+            "strike_angle": 45,
+            "lift_coefficient": 1.2
+        }
+    },
+    {
+        "id": "lagori",
+        "slug": "lagori",
+        "title": "Lagori",
+        "description": "A high-energy team game involving a ball and a pile of seven flat stones.",
+        "category": "Traditional",
+        "history": "Mentioned in the Bhagavata Purana, Lagori has been played for millennia. It symbolizes focus and reconstruction.",
+        "playerCount": "2 Teams of 9",
+        "equipment": {
+            "stones": {
+                "name": "Seven Stones",
+                "spec": "Flat stones of decreasing size."
+            },
+            "ball": {
+                "name": "Rubber Ball",
+                "spec": "Soft rubber or tennis ball."
+            }
+        },
+        "rules": {
+            "setup": "Stones are stacked in decreasing order of size.",
+            "strike": "Seeker throws ball to break the stack.",
+            "scoring": "Seekers must rebuild the stack while avoiding being hit by the ball.",
+            "out_conditions": [
+                "Seeker hit by ball before stack is rebuilt."
+            ]
+        },
+        "stepByStepRules": [
+            "Stack 7 stones.",
+            "Throw ball to scatter stones.",
+            "Fielders try to hit Seekers with ball.",
+            "Seekers try to rebuild stack."
+        ],
+        "standardPlay": [
+            "Phase 1: The Stack Setup",
+            "Seven flat stones are stacked in the center of a circular boundary (radius ~5 meters).",
+            "The stack must be in decreasing order of size, forming a pyramid.",
+            "The Seeking Team (Attackers) lines up at a crease line 10 meters away.",
+            "The Fielding Team (Defenders) scatters around the boundary, behind the crease.",
+            "",
+            "Phase 2: The Break",
+            "A Seeker gets 3 attempts to throw a soft rubber ball at the stack.",
+            "If they miss all 3, the teams switch roles.",
+            "If they hit and the stack falls, the game enters the 'Chaos Phase'.",
+            "The ball immediately belongs to fin the Fielding team.",
+            "",
+            "Phase 3: The Reconstruction (Chaos Phase)",
+            "The Seekers scatter within the boundary.",
+            "Their goal is to re-stack the 7 stones and shout 'LAGORI!'.",
+            "The Fielders' goal is to hit ANY Seeker with the ball.",
+            "Fielders can pass the ball to each other to trap Seekers.",
+            "Seekers can shield themselves or dodge, but cannot catch the ball.",
+            "A Seeker can slap the ball away, but if they hold it, they are out.",
+            "",
+            "Phase 4: Conclusion",
+            "If a Seeker is hit: The entire team is OUT. Roles switch.",
+            "If the stack is rebuilt: The Seekers score 1 Point and get to attack again."
+        ],
+        "deepDive": {
+            "heritage": "Lagori, also known as 'Seven Stones' or 'Pithu', finds its roots in the ancient text of the Bhagavata Purana, where Lord Krishna is depicted playing it with his friends. It is a game that mimics the cycle of destruction and creation (Shiva and Brahma). The falling stones represent chaos, and the rebuilding represents order.",
+            "foulGlossary": [
+                {
+                    "term": "Crease Cross",
+                    "description": "Throwing the ball while stepping over the 10m line."
+                },
+                {
+                    "term": "Body Shield",
+                    "description": "Using a teammate as a human shield to block the ball (Allowed, but risky)."
+                },
+                {
+                    "term": "Kick-Out",
+                    "description": "Kicking the stones intentionally to scatter them further (Illegal)."
+                }
+            ],
+            "winningStrategies": [
+                "The Star Formation: Seekers should surround the stack in a star shape to communicate incoming ball trajectory.",
+                "The Decoy: One Seeker acts as a distraction, dancing near the fielders to draw the throw, while the 'Architect' rebuilds the stack.",
+                "Rapid Pass: Fielders should never hold the ball for more than 2 seconds. Quick passing disorients the Seekers."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Crossing throwing line.",
+            "tournament_mode": "3 Sets of 3 minutes each."
+        },
+        "proLeagueStatus": "Indian Lagori Premier League"
+    },
+    {
+        "id": "kancha",
+        "slug": "kancha",
+        "title": "Kancha",
+        "description": "A game of aim and precision played with glass marbles.",
+        "category": "Traditional",
+        "history": "Popular across rural India, Kancha dates back to the Harappan civilization where stone balls were used.",
+        "playerCount": "2+ Players",
+        "equipment": {
+            "marbles": {
+                "name": "Kancha (Marbles)",
+                "spec": "Glass spheres of various colors."
+            }
+        },
+        "rules": {
+            "setup": "Draw a circle in the dirt.",
+            "strike": "Use middle finger to flick your marble at others.",
+            "scoring": "Hit target marble to win it.",
+            "out_conditions": [
+                "Failing to hit target."
+            ]
+        },
+        "stepByStepRules": [
+            "Scatter marbles in circle.",
+            "Select a target marble.",
+            "Flick striker marble to hit target."
+        ],
+        "standardPlay": [
+            "Phase 1: The Ring",
+            "A circle of approximately 1 meter diameter is drawn on flat, hard ground.",
+            "Each player contributes 2 marbles to the pool, placed randomly inside the circle.",
+            "Players stand 2 meters away at a 'Start Line'.",
+            "",
+            "Phase 2: The Ante (Turn Selection)",
+            "Players throw their striker marble towards a hole (Gadda) near the circle.",
+            "The player closest to the hole goes first.",
+            "",
+            "Phase 3: The Strike",
+            "The player squats at the edge of the circle.",
+            "Grip: The striker marble is held taut between the forefinger of the left hand and the middle finger of the right hand.",
+            "Action: The right middle finger is pulled back like a triggered bowstring and released to flick the marble.",
+            "",
+            "Phase 4: The Target",
+            "The player must nominate a specific marble in the ring to hit.",
+            "If they hit the nominated marble and drive it out of the circle, they win that marble.",
+            "They continue to strike as long as they keep winning marbles.",
+            "",
+            "Phase 5: Elimination",
+            "If the striker fails to hit, or hits a non-nominated marble, their turn ends.",
+            "If the striker's marble stays inside the ring, it becomes a target for others."
+        ],
+        "deepDive": {
+            "heritage": "Excavations at Mohenjo-daro have revealed small stone spheres, suggesting Kancha (or Goti) is one of the oldest games in human history. It teaches not just aim, but the principles of fulcrum and leverage essential for the finger-flick technique.",
+            "foulGlossary": [
+                {
+                    "term": "Thuk-thuk",
+                    "description": "Touching the marble twice (double hit)."
+                },
+                {
+                    "term": "Slippage",
+                    "description": "Releasing the marble before the finger snap is complete."
+                },
+                {
+                    "term": "Knee-Touch",
+                    "description": "Touching the ground with the knee while shooting (in some variants, only feet can touch)."
+                }
+            ],
+            "winningStrategies": [
+                "The Backspin Snap: Flick the bottom of the marble to impart backspin, ensuring your striker stays in the ring after impact.",
+                "The Knuckle Bridge: Use the left hand's knuckles to create a stable bridge for higher accuracy on uneven ground.",
+                "Psychological Warfare: Call out the hardest marble to hit to intimidate opponents."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Crossing circle line.",
+            "tournament_mode": "Precision target shooting rounds."
+        }
+    },
+    {
+        "id": "lattu",
+        "slug": "lattu",
+        "title": "Lattu",
+        "description": "The art of spinning a wooden top with a string.",
+        "category": "Traditional",
+        "history": "Wooden tops have been found in excavations from 2000 BC.",
+        "playerCount": "1+ Players",
+        "equipment": {
+            "top": {
+                "name": "Lattu",
+                "spec": "Wooden top with metal nail point."
+            },
+            "string": {
+                "name": "Dori",
+                "spec": "Cotton string."
+            }
+        },
+        "rules": {
+            "setup": "Wrap string around the top.",
+            "strike": "Thrust top towards ground and pull string back.",
+            "scoring": "Longest spin wins.",
+            "out_conditions": [
+                "Top fails to spin."
+            ]
+        },
+        "stepByStepRules": [
+            "Wrap string efficiently.",
+            "Throw onto smooth surface.",
+            "Scoop up with string (advanced)."
+        ],
+        "standardPlay": [
+            "Phase 1: The Winding",
+            "A knot is tied at the nail-end of the string (Dori).",
+            "The string is wound tightly starting from the nail, moving up the conical body of the Lattu.",
+            "Standard winding requires 7-9 loops for optimal torque.",
+            "",
+            "Phase 2: The Grip",
+            "The Lattu is held inverted (nail pointing up) between the thumb, index, and middle finger.",
+            "The loose end of the string is wrapped around the ring finger for anchorage.",
+            "",
+            "Phase 3: The Release (The Whip)",
+            "The player throws the Lattu vertically towards the ground.",
+            "At the moment of release, the string is jerked back rapidly.",
+            "This uncoils the string, imparting high, gyroscopic RPM to the top.",
+            "",
+            "Phase 4: The Toss",
+            "The Lattu lands on its nail and spins.",
+            "Advanced Check: The player can use the string to loop around the spinning nail and lift the Lattu into their hand.",
+            "Winning: In a 'Spin-Off', the last Lattu standing upright wins."
+        ],
+        "deepDive": {
+            "heritage": "Lattu is a physics lesson in action. Historically, tops were made of terracotta in the Indus Valley. The wooden Lattu with a metal nail became popular in the 20th century. It demonstrates the conservation of angular momentum.",
+            "foulGlossary": [
+                {
+                    "term": "Mattai",
+                    "description": "The Lattu fails to spin and falls flat immediately (Dead spin)."
+                },
+                {
+                    "term": "Nail Drag",
+                    "description": "The nail scrapes the ground moving laterally, losing energy."
+                },
+                {
+                    "term": "String Slip",
+                    "description": "The string comes off the finger during the throw."
+                }
+            ],
+            "winningStrategies": [
+                "The Vertical Snap: Ensure the pull-back is perfectly vertical to prevent the Lattu from wobbling (Precession).",
+                "Surface Selection: Always aim for the smoothest patch of concrete; even a tiny pebble can kill the spin.",
+                "The Hand Transfer: Master the art of scooping the Lattu onto the palm. It looks cool and allows you to stabilize a wobbling top."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Interference with other tops.",
+            "tournament_mode": "Timed spin battles."
+        }
+    },
+    {
+        "id": "kho-kho",
+        "slug": "kho-kho",
+        "title": "Kho-Kho",
+        "description": "A tactical tag game of chasing and dodging.",
+        "category": "Traditional",
+        "history": "Originated in Maharashtra, evolved from chariots and warfare tactics.",
+        "playerCount": "2 Teams of 12",
+        "equipment": {
+            "poles": {
+                "name": "Poles",
+                "spec": "Two wooden poles at ends of court."
+            }
+        },
+        "rules": {
+            "setup": "Chasers sit in a line facing alternate directions.",
+            "strike": "Chasers tag opponents.",
+            "scoring": "Points for tagging defenders.",
+            "out_conditions": [
+                "Tagged by chaser.",
+                "Stepping out of bounds."
+            ]
+        },
+        "stepByStepRules": [
+            "Chasers line up.",
+            "Active chaser tags seated chaser ('Kho').",
+            "Defender dodges chasers."
+        ],
+        "standardPlay": [
+            "Phase 1: Field Setup",
+            "Rectangular court: 27m x 16m.",
+            "A central lane divides the court lengthwise.",
+            "Two poles are fixed at either end of the central lane.",
+            "8 Chasers sit in the central lane squares, facing alternate directions (North/South).",
+            "The 9th Chaser (Active Chaser) stands near a pole.",
+            "",
+            "Phase 2: The Defense",
+            "3 Defenders enter the court. They can run anywhere.",
+            "Their goal is to survive for 7 minutes without being tagged.",
+            "",
+            "Phase 3: The Chase",
+            "The Active Chaser attempts to tag a Defender.",
+            "CRITICAL RULE: The Active Chaser CANNOT cross the central lane. They can only move in one direction until they reach a pole.",
+            "To change direction or cross the lane, they must pass the 'Kho'.",
+            "",
+            "Phase 4: The Kho (Pass)",
+            "The Active Chaser touches the back of a seated Chaser and shouts 'KHO!'.",
+            "The seated Chaser immediately stands up and becomes the Active Chaser.",
+            "They can choose the direction of the chase.",
+            "",
+            "Phase 5: Elimination",
+            "A Defender is OUT if touched or if they step out of bounds.",
+            "When all 3 Defenders are out, the next batch of 3 enters.",
+            "Victory: Team with most tags (points) wins."
+        ],
+        "deepDive": {
+            "heritage": "Kho-Kho evolved from 'Rathaera', a tactic used in ancient Indian warfare involving chariots. The zigzag movement of the chasers mimics the tactical deployment of soldiers breaking enemy lines. It is a supreme test of agility and lung power.",
+            "foulGlossary": [
+                {
+                    "term": "Late Kho",
+                    "description": "Touching the seated chaser AFTER crossing their line of sight."
+                },
+                {
+                    "term": "Direction Fault",
+                    "description": "The active chaser turns their shoulder more than 90 degrees (must commit to a direction)."
+                },
+                {
+                    "term": "Recoil",
+                    "description": "Stepping back after starting a run in one direction."
+                }
+            ],
+            "winningStrategies": [
+                "The Fake Kho: Pretend to give a Kho to freeze the defender, then dash to the pole.",
+                "The Pole Dive: Use the pole as an anchor to swing your body rapidly 180 degrees (The Pole Turn).",
+                "Chain Defense: Defenders should run in a figure-8 pattern through the seated chasers to confuse the active chaser."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Early Kho.",
+            "tournament_mode": "Ultimate Kho Kho League format."
+        },
+        "proLeagueStatus": "Ultimate Kho Kho"
+    },
+    {
+        "id": "kabaddi",
+        "slug": "kabaddi",
+        "title": "Kabaddi",
+        "description": "A contact sport of strength, breath control, and agility.",
+        "category": "Traditional",
+        "history": "Ancient origins in Tamil Nadu, derived from 'Kai-pidi' (holding hands).",
+        "playerCount": "2 Teams of 7",
+        "equipment": {
+            "mat": {
+                "name": "Mat",
+                "spec": "Synthetic foam court."
+            }
+        },
+        "rules": {
+            "setup": "Raider enters opponent half.",
+            "strike": "Touch defenders and return.",
+            "scoring": "1 point per touch.",
+            "out_conditions": [
+                "Tackled by defenders.",
+                "Breath broken."
+            ]
+        },
+        "stepByStepRules": [
+            "Chant 'Kabaddi'.",
+            "Cross raid line.",
+            "Touch defender.",
+            "Return to midline."
+        ],
+        "standardPlay": [
+            "Phase 1: The Arena",
+            "Court: 13m x 10m (Men). Two halves separated by a 'Midline'.",
+            "The 'Baulk Line' is 3.75m from the midline.",
+            "The 'Bonus Line' is 1m beyond the Baulk Line.",
+            "Teams: 7 Players on court, 5 substitutes.",
+            "",
+            "Phase 2: The Raid",
+            "A 'Raider' enters the opponent's half.",
+            "Cant: They must continuously chant 'Kabaddi-Kabaddi' without inhaling.",
+            "Validation: The Raider must cross the Baulk Line to make the raid valid.",
+            "",
+            "Phase 3: The Attack",
+            "The Raider tries to touch one or more Defenders (Antis) using hand blocks, toe touches, or kicks.",
+            "Once a touch is made, the Raider must escape back to the Midline.",
+            "",
+            "Phase 4: The Struggle",
+            "Defenders act as a unit to tackle the Raider.",
+            "They must pin the Raider to the ground until their breath (Cant) breaks.",
+            "If the Raider reaches the midline while touching a defender, all touched defenders are OUT.",
+            "",
+            "Phase 5: Scoring",
+            "1 Point per defender eliminated.",
+            "1 Bonus Point for crossing the Bonus Line (if 6+ defenders are present).",
+            "1 Point for defenders if the Raider is tackled (empty lung)."
+        ],
+        "deepDive": {
+            "heritage": "Kabaddi originated as a way to practice self-defense and hunting tactics. The 'Cant' (chanting) simulates the yoga practice of Pranayama (breath control), proving that physical strength is useless without inner focus.",
+            "foulGlossary": [
+                {
+                    "term": "Cant Break",
+                    "description": "Inhaling or stopping the chant while in opponent territory."
+                },
+                {
+                    "term": "Jersey Pull",
+                    "description": "Grabbing the raider by their clothes (Immediate penalty)."
+                },
+                {
+                    "term": "Lobby Step",
+                    "description": "Stepping into the side lobbies without a touch being made."
+                }
+            ],
+            "winningStrategies": [
+                "The Dubki: Ducking low under a chain of high-holding defenders to escape.",
+                "The Scorpion Kick: While turning back, snapping the leg up to tag a defender behind you.",
+                "Ankle Hold: The corner defender dives for the Raider's ankle; the most effective tackle in the game."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Jersey pulling.",
+            "tournament_mode": "Pro Kabaddi League rules."
+        },
+        "proLeagueStatus": "Pro Kabaddi League"
+    },
+    {
+        "id": "pachisi",
+        "slug": "pachisi",
+        "title": "Pachisi",
+        "description": "The Royal Game of India, a cross and circle board game.",
+        "category": "Traditional",
+        "history": "Played by Mughal emperors, notably Akbar with living pieces.",
+        "playerCount": "4 Players",
+        "equipment": {
+            "board": {
+                "name": "Cloth Board",
+                "spec": "Cross shaped."
+            },
+            "shells": {
+                "name": "Cowrie Shells",
+                "spec": "Used as dice."
+            }
+        },
+        "rules": {
+            "setup": "Pieces start at center.",
+            "strike": "Throw shells to move.",
+            "scoring": "First to loop board and return wins.",
+            "out_conditions": [
+                "Piece captured by opponent."
+            ]
+        },
+        "stepByStepRules": [
+            "Throw shells.",
+            "Move pawn counter-clockwise.",
+            "Capture opponent ponds to send them home."
+        ],
+        "standardPlay": [
+            "Phase 1: The Board",
+            "A cross-shaped board with 4 arms.",
+            "Each arm has 3 columns of 8 squares.",
+            "The center square is the 'Charkoni' (Home).",
+            "Three squares on each arm are marked with an 'X' (Castles).",
+            "",
+            "Phase 2: The Dice (Cowries)",
+            "6 or 7 Cowrie shells are thrown.",
+            "The number of shells landing with the mouth up determines the move.",
+            "25 (Pachisi), 10, or 1-6.",
+            "A throw of 6, 10, or 25 gives a Bonus Turn.",
+            "",
+            "Phase 3: Movement",
+            "Players enter pieces from the Charkoni onto their home arm.",
+            "Movement is counter-clockwise around the outer perimeter of the board.",
+            "Pieces must travel down the middle column of their home arm to finish.",
+            "",
+            "Phase 4: Capture",
+            "If a piece lands on a square occupied by an opponent, the opponent's piece is captured.",
+            "Captured pieces return to the Charkoni and must restart.",
+            "Pieces on 'Castle' squares cannot be captured.",
+            "",
+            "Phase 5: Victory",
+            "The first team (players sit opposite each other) to get all 8 pieces (4 each) back to the Charkoni wins."
+        ],
+        "deepDive": {
+            "heritage": "Known as the 'Royal Game', Akbar the Great played Pachisi using harem slave-girls as pieces on a giant board at Fatehpur Sikri. It is the sophisticated ancestor of Ludo, involving heavy strategy rather than just luck.",
+            "foulGlossary": [
+                {
+                    "term": "False Entry",
+                    "description": "Moving a piece into the home column without completing the lap."
+                },
+                {
+                    "term": "Castle Breach",
+                    "description": "Attempting to capture a piece on a Castle square."
+                },
+                {
+                    "term": "Turn Skip",
+                    "description": "Forgetting to take the bonus turn after rolling a 6/10/25."
+                }
+            ],
+            "winningStrategies": [
+                "The Blockade: Keep two pieces together (a double). In some variants, doubles cannot be passed or captured.",
+                "Castle Camping: Leave a piece on a Castle near the opponent's entry point to ambush them.",
+                "The Sacrifice: Allow a piece to be captured to lure an opponent off a Castle."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Moving wrong number of steps.",
+            "tournament_mode": "Timed rapid play."
+        }
+    },
+    {
+        "id": "bgmi",
+        "slug": "bgmi",
+        "title": "BGMI",
+        "description": "Battlegrounds Mobile India - A battle royale survival shooter.",
+        "category": "Modern",
+        "history": "The Indian version of PUBG Mobile, a cultural phenomenon in mobile gaming.",
+        "playerCount": "Squads of 4",
+        "equipment": {
+            "device": {
+                "name": "Mobile",
+                "spec": "Smartphone"
+            }
+        },
+        "rules": {
+            "setup": "Drop onto island.",
+            "strike": "Eliminate opponents.",
+            "scoring": "Survival rank + Kills.",
+            "out_conditions": [
+                "Health reaches 0."
+            ]
+        },
+        "stepByStepRules": [
+            "Drop from plane.",
+            "Loot weapons.",
+            "Move into safe zone.",
+            "Survive."
+        ],
+        "standardPlay": [
+            "Phase 1: The Drop",
+            "100 players parachute from a plane onto an 8x8 km island (Erangel).",
+            "Squads mark a landing zone (LZ) based on the flight path.",
+            "Goal: Land fast, find a gun immediately.",
+            "",
+            "Phase 2: The Loot & Rotate",
+            "Players scavenge buildings for guns (ARs, SMGs, Snipers), armor (Level 1-3), and meds.",
+            "Vehicles (UAZ, Buggy) are secured for mobility.",
+            "The 'Blue Zone' (electric field) begins to shrink, forcing players inward.",
+            "",
+            "Phase 3: Engagement",
+            "Firefights occur at medium to long range.",
+            "Knock: A player reduced to 0 HP is 'Knocked' and crawls. They can be revived by a teammate.",
+            "Thirst: Eliminating a knocked player to secure the kill point.",
+            "",
+            "Phase 4: The End Circles",
+            "The safe zone becomes tiny. Cover is scarce.",
+            "Teams use smoke grenades to create visual walls.",
+            "Positioning (High ground/Hard cover) is more important than aim.",
+            "",
+            "Phase 5: Chicken Dinner",
+            "The last squad alive wins. Winner Winner Chicken Dinner."
+        ],
+        "deepDive": {
+            "heritage": "BGMI isn't just a game; it's a digital sport that sparked the eSports revolution in India. It created a parallel economy of streamers and pro-athletes. It tests communication, reflex, and micro-management under extreme pressure.",
+            "foulGlossary": [
+                {
+                    "term": "Teaming",
+                    "description": "Colluding with an enemy squad (Bannable offense)."
+                },
+                {
+                    "term": "Zone Camping",
+                    "description": "Staying deep in the blue zone to avoid fights (Valid but risky)."
+                },
+                {
+                    "term": "Stream Sniping",
+                    "description": "Watching a streamer to find their location in-game."
+                }
+            ],
+            "winningStrategies": [
+                "Gatekeeping: Holding the edge of the safe zone to kill teams rotating in late.",
+                "Third-Partying: Waiting for two teams to fight, then attacking the winner while they are weak.",
+                "Utility Spam: In the final circle, throw every grenade and molotov you have."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Hacking/Cheating.",
+            "tournament_mode": "BGIS / BMPS Official formats."
+        },
+        "proLeagueStatus": "BGIS (Battlegrounds Mobile India Series)"
+    },
+    {
+        "id": "valorant",
+        "slug": "valorant",
+        "title": "Valorant",
+        "description": "A 5v5 character-based tactical shooter.",
+        "category": "Modern",
+        "history": "Riot Games' shooter has a massive Indian following, with an Indian agent 'Harbor'.",
+        "playerCount": "5v5",
+        "equipment": {
+            "pc": {
+                "name": "PC",
+                "spec": "Windows PC"
+            }
+        },
+        "rules": {
+            "setup": "Pick Agents.",
+            "strike": "Plant/Defuse Spike or Eliminate.",
+            "scoring": "First to 13 rounds.",
+            "out_conditions": [
+                "Eliminated for round."
+            ]
+        },
+        "stepByStepRules": [
+            "Buy phase.",
+            "Execute site take.",
+            "Plant spike.",
+            "Defend post-plant."
+        ],
+        "standardPlay": [
+            "Phase 1: Agent Select",
+            "Teams pick 5 Agents from roles: Duelist (Entry), Initiator (Intel), Controller (Smokes), Sentinel (Defense).",
+            "No duplicate agents on the same team.",
+            "",
+            "Phase 2: The Economy (Buy Phase)",
+            "Players spawn with credits.",
+            "Round 1: Pistol Round (800 credits).",
+            "Teams must decide to Save (Eco), Force Buy, or Full Buy based on previous win/loss.",
+            "",
+            "Phase 3: Attack (Terrorist)",
+            "Goal: Enter a bomb site (A, B, or C) and plant the 'Spike'.",
+            "Strategy: Use smokes to block sightlines and flashes to blind defenders.",
+            "",
+            "Phase 4: Defense (Counter-Terrorist)",
+            "Goal: Prevent the plant or Defuse the Spike if planted.",
+            "Strategy: Hold angles, wait for info, and play for 'Retake' (taking back the site as a group).",
+            "",
+            "Phase 5: The Clutch",
+            "If the Spike is planted, Attackers have 45 seconds to defend it.",
+            "Defenders have 45 seconds to defuse (7 seconds to defuse).",
+            "First to 13 rounds wins. Overtime at 12-12."
+        ],
+        "deepDive": {
+            "heritage": "Valorant blends the gunplay of Counter-Strike with the ability usage of Overwatch. The addition of Agent 'Harbor' (Varun Batra) brought Indian water-bending mythology into the global spotlight.",
+            "foulGlossary": [
+                {
+                    "term": "Insta-Lock",
+                    "description": "Selecting a Duelist immediately without discussing team comp."
+                },
+                {
+                    "term": "Lurking",
+                    "description": "Playing away from the team to catch rotating enemies (Good unless you die)."
+                },
+                {
+                    "term": "Baiting",
+                    "description": "Letting a teammate die to get a trade kill."
+                }
+            ],
+            "winningStrategies": [
+                "Crossfire Setup: Two defenders hold the same choke point from different angles.",
+                "Defaulting: Spread out early to catch aggression before grouping for a site hit.",
+                "Economy Management: Sometimes, losing a round but saving a vandal (rifle) is better than winning with 1 player alive."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Toxic behavior.",
+            "tournament_mode": "VCT Challengers South Asia."
+        },
+        "proLeagueStatus": "VCT Ascension"
+    },
+    {
+        "id": "gully-cricket",
+        "slug": "gully-cricket",
+        "title": "Gully Cricket",
+        "description": "Street cricket played in narrow alleys with improvised rules.",
+        "category": "Modern",
+        "history": "The grassroots breeding ground for Indian cricket legends.",
+        "playerCount": "Flexible",
+        "equipment": {
+            "bat": {
+                "name": "Bat",
+                "spec": "Wooden or Plastic."
+            },
+            "ball": {
+                "name": "Ball",
+                "spec": "Tennis/Rubber ball."
+            }
+        },
+        "rules": {
+            "setup": "Wickets drawn on wall or box.",
+            "strike": "Hit ball.",
+            "scoring": "Runs by running or boundaries.",
+            "out_conditions": [
+                "Direct hit to house/window.",
+                "One-tip-one-hand catch."
+            ]
+        },
+        "stepByStepRules": [
+            "Toss.",
+            "Batting team sets target.",
+            "One-tip-one-hand is out."
+        ],
+        "standardPlay": [
+            "Phase 1: The Agreeemnt",
+            "The most important phase. Rules are debated before the toss.",
+            "Is the wall 'Out' or '2 Runs'? Can we bowl fast?",
+            "Wickets are drawn on a wall with chalk or 3 bricks are verified.",
+            "",
+            "Phase 2: The Bowling",
+            "Due to narrow space, bowling is often short run-up or 'Chuck' allowed.",
+            "Spin is king. Fast bowling is often banned to protect windows.",
+            "Underarm bowling might be mandatory for small kids.",
+            "",
+            "Phase 3: The Batting",
+            "Full 360-degree shots.",
+            "Straight drive might be 4 runs.",
+            "Reverse sweep might be into Mrs. Sharma's balcony (OUT).",
+            "Since running is hard, value serves on boundaries.",
+            "",
+            "Phase 4: Special Rules",
+            "One-Tip-One-Hand: If the ball bounces once, a fielder can catch it with one hand to dismiss the batsman.",
+            "Jack: An extra player who fields for both teams or bats last.",
+            "Baby Over: The first ball for a new batsman is a free hit (trial).",
+            "",
+            "Phase 5: The Dispute",
+            "Every wicket is debated. 'It hit the bat first!' vs 'It was LBW!'.",
+            "The owner of the bat usually wins the argument."
+        ],
+        "deepDive": {
+            "heritage": "It is the democratization of Cricket. Played in every alley (Gully) of Mumbai, Delhi, and Chennai. It teaches adaptation. The restricted space forces players to invent shots like the 'Scoop' long before pros used them.",
+            "foulGlossary": [
+                {
+                    "term": "Window Smash",
+                    "description": "Breaking a neighbor's glass. Immediate Game Over + Run away."
+                },
+                {
+                    "term": "Chuck",
+                    "description": "Throwing the ball instead of bowling (Bent elbow)."
+                },
+                {
+                    "term": "Double Batting",
+                    "description": "Refusing to leave the crease after being out."
+                }
+            ],
+            "winningStrategies": [
+                "Wall Utilisation: Use the side walls to deflect the ball past the fielder.",
+                "Toe-Crusher: Bowl yorkers. In a small space, the batsman cannot back lift high enough to dig it out.",
+                "Own the Gear: If you own the bat, you can demand to open the batting."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Interfering with traffic.",
+            "tournament_mode": "Box Cricket Leagues."
+        }
+    },
+    {
+        "id": "chess",
+        "slug": "chess",
+        "title": "Chess",
+        "description": "The ultimate game of strategy, originating in India as Chaturanga.",
+        "category": "Modern",
+        "history": "India is now a chess superpower with multiple teen Grandmasters.",
+        "playerCount": "1v1",
+        "equipment": {
+            "board": {
+                "name": "Board",
+                "spec": "64 squares."
+            }
+        },
+        "rules": {
+            "setup": "Pieces on board.",
+            "strike": "Checkmate.",
+            "scoring": "Win, Loss, Draw.",
+            "out_conditions": [
+                "Checkmate."
+            ]
+        },
+        "stepByStepRules": [
+            "Move pawn.",
+            "Develop Knight.",
+            "Control Center.",
+            "Checkmate King."
+        ],
+        "standardPlay": [
+            "Phase 1: The Opening",
+            "Goal: Control the center (e4, d4, e5, d5).",
+            "Develop minor pieces (Knights, Bishops) to active squares.",
+            "King Safety: Castle early (swap King and Rook).",
+            "Do not move the same piece twice unless necessary.",
+            "",
+            "Phase 2: The Middlegame",
+            "Tactics dominate here.",
+            "Fork: Attacking two pieces at once.",
+            "Pin: Freezing a piece because moving it exposes a higher value piece.",
+            "Skewer: Attacking a high value piece to expose a piece behind it.",
+            "Strategy: Create weak squares in opponent territory.",
+            "",
+            "Phase 3: The Endgame",
+            "Most pieces are traded off.",
+            "Goal: Promote a pawn. Move it to the other side to become a Queen.",
+            "The King becomes an active fighting piece.",
+            "Opposition: Using the Kings to block each other.",
+            "",
+            "Phase 4: Checkmate",
+            "The King is under attack (Check) and has no legal moves to escape.",
+            "Game Ends immediately.",
+            "",
+            "Phase 5: Time Control",
+            "In competitive play, if your clock hits 0:00, you lose (Flag fall)."
+        ],
+        "deepDive": {
+            "heritage": "Originally 'Chaturanga' (Four Divisions of Army: Infantry, Cavalry, Elephants, Chariotry). It travelled from India to Persia (Shatranj) and then to Europe. It is the ultimate simulation of war without blood.",
+            "foulGlossary": [
+                {
+                    "term": "Touch-Move",
+                    "description": "If you touch a piece, you MUST move it."
+                },
+                {
+                    "term": "Illegal Move",
+                    "description": "Moving a Knight like a Bishop. Two illegal moves = Loss."
+                },
+                {
+                    "term": "Clock Slash",
+                    "description": "Hitting the clock too hard (Unsportsmanlike)."
+                }
+            ],
+            "winningStrategies": [
+                "Control the Open File: Put Rooks on columns with no pawns.",
+                "Knight Outpost: Place a Knight on a square where it cannot be attacked by pawns.",
+                "Prophylaxis: Ask 'What does my opponent want to do?' and stop it before focusing on your plan."
+            ]
+        },
+        "modern_rules": {
+            "fouls": "Touch-move.",
+            "tournament_mode": "FIDE Standard/Rapid/Blitz."
+        },
+        "proLeagueStatus": "Global Chess League"
+    }
+]
